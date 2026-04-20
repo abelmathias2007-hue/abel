@@ -1,0 +1,152 @@
+/* Importar una fuente moderna desde Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f4f7f6;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Encabezado */
+header {
+    background-color: #003366; /* Azul Institucional */
+    color: white;
+    padding: 2rem 0;
+    text-align: center;
+    border-bottom: 4px solid #d4af37; /* Dorado */
+}
+
+header h1 {
+    letter-spacing: 2px;
+    font-weight: 700;
+}
+
+/* Navegación */
+nav {
+    background-color: #002244;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+nav ul li a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 1rem 1.5rem;
+    transition: background 0.3s, color 0.3s;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    background-color: #d4af37;
+    color: #002244;
+}
+
+/* Contenedor principal */
+div {
+    max-width: 1000px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* Lista de nombres (Estilo de tarjetas pequeñas) */
+div > ul {
+    list-style: none;
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 10px;
+    margin-bottom: 3rem;
+}
+
+div > ul li {
+    background: white;
+    padding: 10px;
+    border-left: 4px solid #003366;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    font-size: 0.85rem;
+}
+
+/* Tabla de Parlamentarios */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    overflow: hidden; /* Para que los bordes redondeados funcionen */
+}
+
+th, td {
+    padding: 15px;
+    text-align: left;
+    border: none; /* Quitamos el borde tosco del HTML */
+}
+
+th {
+    background-color: #003366;
+    color: white;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    letter-spacing: 1px;
+}
+
+tr:nth-child(even) {
+    background-color: #f9f9f9;
+}
+
+tr:hover {
+    background-color: #f1f4f9;
+}
+
+/* Estilo de las fotos */
+table img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid #d4af37;
+    display: block;
+    margin: auto;
+}
+
+/* Ajuste para columnas específicas */
+td:nth-child(3) {
+    text-align: center;
+}
+
+td:nth-child(2) {
+    font-weight: bold;
+    color: #0055aa;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+    
+    table {
+        font-size: 0.8rem;
+    }
+    
+    table img {
+        width: 40px;
+        height: 40px;
+    }
+}

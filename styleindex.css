@@ -1,0 +1,162 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* FONDO GENERAL */
+body {
+    background: #f4f6f9;
+    color: #333;
+}
+
+/* NAVBAR */
+.principal {
+    background: #0d1b2a;
+    padding: 15px 30px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.principal h1 {
+    color: #fff;
+    margin-bottom: 10px;
+    font-size: 24px;
+}
+
+/* MENÚ */
+.principal ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.principal ul li {
+    position: relative;
+}
+
+.principal ul li a {
+    text-decoration: none;
+    color: #e0e1dd;
+    padding: 8px 12px;
+    transition: 0.3s;
+    border-radius: 6px;
+}
+
+.principal ul li a:hover {
+    background: #1b263b;
+    color: #fff;
+}
+
+/* SUBMENÚ */
+/* SUBMENÚ FIX */
+.submenu {
+    position: relative;
+}
+
+.submenu ul {
+    display: none;
+    position: absolute;
+    top: 100%; /* pegado al menú */
+    left: 0;
+    background: #1b263b;
+    flex-direction: column;
+    min-width: 200px;
+    border-radius: 8px;
+    overflow: hidden;
+    padding: 5px 0;
+    z-index: 1000;
+}
+
+/* IMPORTANTE: mantiene abierto aunque bajes */
+.submenu:hover ul,
+.submenu ul:hover {
+    display: flex;
+}
+
+/* LINKS DEL SUBMENÚ */
+.submenu ul li a {
+    padding: 10px 15px;
+    display: block;
+    white-space: nowrap;
+}
+
+.submenu ul li a:hover {
+    background: #415a77;
+}
+
+/* CONTENEDOR PRINCIPAL */
+.padre {
+    padding: 40px;
+    display: flex;
+    justify-content: center;
+}
+
+/* GRID DE TARJETAS */
+.hijo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* TARJETAS */
+.nieto {
+    background: #fff;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.nieto:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* IMÁGENES */
+.nieto img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    margin: 15px 0;
+}
+
+/* TÍTULOS */
+.nieto h2 {
+    color: #0d1b2a;
+    margin-bottom: 10px;
+}
+
+.nieto h1 {
+    font-size: 18px;
+    margin: 10px 0;
+    color: #1b263b;
+}
+
+/* LISTAS */
+.nieto li {
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+/* FOOTER */
+footer {
+    background: #0d1b2a;
+    color: #fff;
+    text-align: center;
+    padding: 15px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    .principal ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}

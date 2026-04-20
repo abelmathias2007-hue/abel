@@ -1,0 +1,33 @@
+/* Decoración específica para páginas de contenido como Misión/Visión */
+.nieto h2 {
+    background: linear-gradient(135deg, #003366, #00509d); /* Degradado elegante */
+    border-radius: 8px 8px 0 0;
+}
+
+.nieto p {
+    font-size: 1.1rem;
+    padding: 25px;
+}
+
+/* Efecto de "caja de información" para los puntos clave */
+.nieto li {
+    background: #f8f9fa;
+    padding: 12px;
+    margin-bottom: 8px;
+    border-radius: 5px;
+    border-left: 4px solid #003366;
+    transition: 0.3s;
+}
+
+.nieto li:hover {
+    background: #eef2f7;
+    padding-left: 30px;
+}
+
+/* Un pequeño divisor decorativo */
+.decoracion {
+    height: 3px;
+    width: 60px;
+    background-color: #d4001d;
+    margin: 20px auto;
+}

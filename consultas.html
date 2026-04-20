@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleindex.css">
+    <title>Consultas - Elecciones 2026</title>
+    <style>
+        /* Decoración específica para Consultas */
+        .search-box {
+            background-color: #f1f3f5;
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            margin-bottom: 30px;
+            border: 2px dashed #004080;
+        }
+        .search-box input {
+            width: 80%;
+            padding: 12px;
+            border-radius: 25px;
+            border: 1px solid #ccc;
+            outline: none;
+        }
+        .pregunta-card {
+            border-bottom: 1px solid #eee;
+            padding: 15px 0;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .pregunta-card:hover {
+            padding-left: 10px;
+            color: #d40000;
+        }
+        .pregunta-card h3 {
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+        }
+        .pregunta-card h3::before {
+            content: "❓";
+            margin-right: 10px;
+            font-size: 1rem;
+        }
+        .respuesta {
+            font-size: 0.95rem;
+            color: #555;
+            margin-top: 8px;
+            display: block; /* En un sitio real podrías ocultarlo con JS */
+        }
+        .canales-ayuda {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .canal {
+            flex: 1;
+            background: #002448;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            font-size: 0.8rem;
+        }
+    </style>
+</head>
+<body>
+    <nav class="principal">
+        <h1>Elecciones Presidenciales 2026</h1>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li class="submenu"><a href="#">Candidatos</a>
+                <ul>
+                    <li><a href="elecciones.html">Presidenciales</a></li>
+                    <li><a href="senadoresn.html">Senadores Nacionales</a></li>
+                    <li><a href="senadoresr.html">Senadores Regionales</a></li>
+                    <li><a href="diputados.html">Diputados</a></li>
+                    <li><a href="parlamentos.html">Parlamento Andino</a></li>
+                </ul>
+            </li>
+            <li><a href="vision.html">Visión</a></li>
+            <li><a href="mision.html">Misión</a></li>
+            <li><a href="pedidos.html">Pedidos</a></li>
+            <li><a href="consultas.html">Consultas</a></li>
+            <li><a href="registrate.html">Regístrate</a></li>
+        </ul>
+    </nav>
+
+    <div class="padre">
+        <div class="hijo">
+            <div class="nieto">
+                <h2>Centro de Consultas Ciudadanas</h2>
+                
+                <p>
+                    <h1>¿Cómo podemos ayudarte?</h1>
+                    <div class="search-box">
+                        <input type="text" placeholder="Escribe tu duda (ej. multa electoral, local de votación)...">
+                    </div>
+
+                    <div class="pregunta-card">
+                        <h3>¿Dónde me toca votar en 2026?</h3>
+                        <span class="respuesta">Podrás consultar tu local de votación oficial a través de la plataforma de la ONPE a partir de enero de 2026 usando tu número de DNI.</span>
+                    </div>
+
+                    <div class="pregunta-card">
+                        <h3>¿Es obligatorio votar en estas elecciones?</h3>
+                        <span class="respuesta">Sí, el voto es obligatorio para todos los ciudadanos peruanos desde los 18 hasta los 70 años.</span>
+                    </div>
+
+                    <div class="pregunta-card">
+                        <h3>¿De cuánto es la multa por no ser miembro de mesa?</h3>
+                        <span class="respuesta">La multa se actualiza anualmente según la UIT, pero se estima que superará los S/ 250 para el proceso del 2026.</span>
+                    </div>
+
+                    <div class="pregunta-card">
+                        <h3>¿Puedo votar con el DNI vencido?</h3>
+                        <span class="respuesta">Normalmente el JNE emite una resolución permitiendo el uso de DNI caducados solo para el día de las elecciones, pero se recomienda renovarlo a tiempo.</span>
+                    </div>
+                </p>
+
+                <p>
+                    <h1>Otros Canales de Atención</h1>
+                    <div class="canales-ayuda">
+                        <div class="canal">
+                            <strong>📞 Teléfono</strong><br>
+                            0800-12345
+                        </div>
+                        <div class="canal">
+                            <strong>📧 Correo</strong><br>
+                            ayuda@elecciones2026.pe
+                        </div>
+                        <div class="canal">
+                            <strong>📍 Oficina</strong><br>
+                            Av. Central 123, Lima
+                        </div>
+                    </div>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Elecciones Presidenciales Perú. Todos los derechos reservados Mathias Abel Urbina</p>
+    </footer>
+</body>
+</html>

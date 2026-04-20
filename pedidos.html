@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleindex.css">
+    <title>Pedidos Ciudadanos - Elecciones 2026</title>
+    <style>
+        /* Estilos específicos para el formulario de pedidos */
+        .form-group {
+            margin-bottom: 20px;
+        }
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 8px;
+            color: #002448;
+        }
+        input[type="text"], 
+        input[type="email"], 
+        select, 
+        textarea {
+            width: 100%;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+            font-family: inherit;
+            font-size: 1rem;
+        }
+        textarea {
+            height: 150px;
+            resize: vertical;
+        }
+        .btn-enviar {
+            background-color: #d40000;
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background 0.3s;
+            width: 100%;
+        }
+        .btn-enviar:hover {
+            background-color: #a30000;
+        }
+        .info-pedidos {
+            background-color: #f1f3f5;
+            padding: 15px;
+            border-radius: 8px;
+            font-size: 0.9rem;
+            margin-bottom: 25px;
+            border-left: 5px solid #ffd700;
+        }
+    </style>
+</head>
+<body>
+    <nav class="principal">
+        <h1>Elecciones Presidenciales 2026</h1>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li class="submenu"><a href="#">Candidatos</a>
+                <ul>
+                    <li><a href="elecciones.html">Presidenciales</a></li>
+                    <li><a href="senadoresn.html">Senadores Nacionales</a></li>
+                    <li><a href="senadoresr.html">Senadores Regionales</a></li>
+                    <li><a href="diputados.html">Diputados</a></li>
+                    <li><a href="parlamentos.html">Parlamento Andino</a></li>
+                </ul>
+            </li>
+            <li><a href="vision.html">Visión</a></li>
+            <li><a href="mision.html">Misión</a></li>
+            <li><a href="pedidos.html">Pedidos</a></li>
+            <li><a href="consultas.html">Consultas</a></li>
+            <li><a href="registrate.html">Regístrate</a></li>
+        </ul>
+    </nav>
+
+    <div class="padre">
+        <div class="hijo">
+            <div class="nieto">
+                <h2>Buzón de Pedidos Ciudadanos</h2>
+                
+                <p>
+                    <h1>Envía tu Solicitud</h1>
+                    <div class="info-pedidos">
+                        <strong>Aviso:</strong> Este espacio es para que los ciudadanos propongan temas que deben ser prioridad para los próximos gobernantes. Sus pedidos serán analizados y clasificados por sector.
+                    </div>
+
+                    <form action="#" method="post">
+                        <div class="form-group">
+                            <label for="nombre">Nombre Completo:</label>
+                            <input type="text" id="nombre" name="nombre" placeholder="Ej. Juan Pérez" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="correo">Correo Electrónico:</label>
+                            <input type="email" id="correo" name="correo" placeholder="correo@ejemplo.com" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="sector">Sector del Pedido:</label>
+                            <select id="sector" name="sector">
+                                <option value="salud">Salud Pública</option>
+                                <option value="educacion">Educación</option>
+                                <option value="seguridad">Seguridad Ciudadana</option>
+                                <option value="economia">Economía y Empleo</option>
+                                <option value="infraestructura">Infraestructura</option>
+                                <option value="otro">Otro</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="mensaje">Descripción del Pedido:</label>
+                            <textarea id="mensaje" name="mensaje" placeholder="Describe brevemente qué cambio o mejora solicitas para el 2026..." required></textarea>
+                        </div>
+
+                        <button type="submit" class="btn-enviar">Enviar Pedido</button>
+                    </form>
+                </p>
+
+                <p>
+                    <h1>¿Qué pasa con mi pedido?</h1>
+                    <li><strong>Registro:</strong> Se le asigna un número de folio.</li>
+                    <li><strong>Clasificación:</strong> Se agrupa con pedidos similares del mismo sector.</li>
+                    <li><strong>Publicación:</strong> Los pedidos más frecuentes serán presentados en el debate presidencial.</li>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Elecciones Presidenciales Perú. Todos los derechos reservados Mathias Abel Urbina</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styleindex.css">
+    <title>Registro Ciudadano - Elecciones 2026</title>
+    <style>
+        /* Estilos específicos para el Registro */
+        .registro-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
+        }
+        
+        .form-full {
+            grid-column: span 2;
+        }
+
+        .label-registro {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #002448;
+        }
+
+        .input-registro {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #eee;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: border-color 0.3s;
+        }
+
+        .input-registro:focus {
+            border-color: #004080;
+            outline: none;
+        }
+
+        .terminos {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            font-size: 0.85rem;
+            margin-top: 10px;
+        }
+
+        .btn-registro {
+            background: linear-gradient(to right, #d40000, #ff4d4d);
+            color: white;
+            padding: 15px;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            width: 100%;
+            margin-top: 20px;
+            box-shadow: 0 4px 10px rgba(212, 0, 0, 0.3);
+            transition: transform 0.2s;
+        }
+
+        .btn-registro:hover {
+            transform: scale(1.01);
+            background: #b30000;
+        }
+
+        .beneficios-registro {
+            background: #fff8e1;
+            padding: 20px;
+            border-radius: 8px;
+            margin-top: 30px;
+            border: 1px solid #ffe082;
+        }
+
+        @media (max-width: 600px) {
+            .registro-grid { grid-template-columns: 1fr; }
+            .form-full { grid-column: span 1; }
+        }
+    </style>
+</head>
+<body>
+    <nav class="principal">
+        <h1>Elecciones Presidenciales 2026</h1>
+        <ul>
+            <li><a href="index.html">Inicio</a></li>
+            <li class="submenu"><a href="#">Candidatos</a>
+                <ul>
+                    <li><a href="elecciones.html">Presidenciales</a></li>
+                    <li><a href="senadoresn.html">Senadores Nacionales</a></li>
+                    <li><a href="senadoresr.html">Senadores Regionales</a></li>
+                    <li><a href="diputados.html">Diputados</a></li>
+                    <li><a href="parlamentos.html">Parlamento Andino</a></li>
+                </ul>
+            </li>
+            <li><a href="vision.html">Visión</a></li>
+            <li><a href="mision.html">Misión</a></li>
+            <li><a href="pedidos.html">Pedidos</a></li>
+            <li><a href="consultas.html">Consultas</a></li>
+            <li><a href="registrate.html">Regístrate</a></li>
+        </ul>
+    </nav>
+
+    <div class="padre">
+        <div class="hijo">
+            <div class="nieto">
+                <h2>Crea tu Cuenta Ciudadana</h2>
+                
+                <p>
+                    <h1>Formulario de Inscripción</h1>
+                    <form action="#" method="POST">
+                        <div class="registro-grid">
+                            <div>
+                                <label class="label-registro">Nombres:</label>
+                                <input type="text" class="input-registro" placeholder="Tus nombres" required>
+                            </div>
+                            <div>
+                                <label class="label-registro">Apellidos:</label>
+                                <input type="text" class="input-registro" placeholder="Tus apellidos" required>
+                            </div>
+                            <div>
+                                <label class="label-registro">DNI:</label>
+                                <input type="text" class="input-registro" maxlength="8" placeholder="8 dígitos" required>
+                            </div>
+                            <div>
+                                <label class="label-registro">Fecha de Nacimiento:</label>
+                                <input type="date" class="input-registro" required>
+                            </div>
+                            <div class="form-full">
+                                <label class="label-registro">Correo Electrónico:</label>
+                                <input type="email" class="input-registro" placeholder="ejemplo@correo.com" required>
+                            </div>
+                            <div class="form-full">
+                                <label class="label-registro">Contraseña:</label>
+                                <input type="password" class="input-registro" placeholder="Mínimo 8 caracteres" required>
+                            </div>
+                        </div>
+
+                        <div class="terminos">
+                            <input type="checkbox" required>
+                            <span>Acepto recibir notificaciones sobre mi local de votación y alertas electorales en mi correo electrónico según la ley de protección de datos.</span>
+                        </div>
+
+                        <button type="submit" class="btn-registro">Crear mi Cuenta</button>
+                    </form>
+
+                    <div class="beneficios-registro">
+                        <h3>✨ Beneficios de registrarte:</h3>
+                        <li>Acceso anticipado a tu local de votación.</li>
+                        <li>Alertas en tiempo real sobre los resultados en tu región.</li>
+                        <li>Posibilidad de enviar propuestas directas a los candidatos.</li>
+                    </div>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 Elecciones Presidenciales Perú. Todos los derechos reservados Mathias Abel Urbina</p>
+    </footer>
+</body>
+</html>
